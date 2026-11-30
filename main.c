@@ -10,7 +10,7 @@ int main(void) {
     printf("%d", result);
     return 0;
 }   
- 
+    
 int func2(int a, int b) {
     return a - b;
 }
